@@ -1,6 +1,23 @@
+<style>
+  /* Accent colors readable on the dark background. */
+  :root {
+    --accent: #8ab4f8;
+    --accent-warm: #ffd166;
+    --accent-alt: #ff9ad5;
+  }
+  .text-accent {
+    color: var(--accent);
+  }
+  .text-accent-warm {
+    color: var(--accent-warm);
+  }
+  .text-accent-alt {
+    color: var(--accent-alt);
+  }
+</style>
 <!-- Theme powered -->
 {% if site.options.engine == true %}
-<div class="text-center" style="color: royalblue;">
+<div class="text-center text-accent">
   <br />
   Made with 💜💜💜💜💜💜 by <br />
   <a href="http://github.com/casjay" target="_blank" rel="noopener">
